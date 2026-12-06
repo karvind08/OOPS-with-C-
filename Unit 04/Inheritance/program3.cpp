@@ -33,5 +33,6 @@ class Student : public Person
 int main(){
     Student S;
     S.showpublicStudent();
+    S.showpublicPerson();
     return 0;
 }
