@@ -34,5 +34,6 @@ int main(){
     Student S;
     S.showpublicStudent();
     S.showpublicPerson();
+    S.showprotectedStudent();
     return 0;
 }
