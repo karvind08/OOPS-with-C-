@@ -22,5 +22,5 @@ int main()
 {
     Child C1;
     C1.show();
-    C1.display();    
+    // C1.display();    Error
 }
