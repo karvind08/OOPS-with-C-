@@ -10,13 +10,13 @@ class Grand
 class Father:public Grand{
      public:
         void fatherdisplay(){
-            cout<<" Grand Display"<<endl;
+            cout<<" Father Display"<<endl;
         }
 };
 class Son:public Father{
     public:
         void sondisplay(){
-            cout<<" Grand Display"<<endl;
+            cout<<" Son Display"<<endl;
         }
 };
 int main()
