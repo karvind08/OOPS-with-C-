@@ -21,5 +21,7 @@ int main(){
     // C1.a = 10;
     C1.B1::a = 10;
     C1.B2::a = 20;
+    cout<<C1.B1::a<<endl;
+    cout<<C1.B2::a<<endl;
     cout<<sizeof(C1)<<endl;
 }
