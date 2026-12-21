@@ -7,7 +7,7 @@ public:
 };
 class B : public A{
 public:
-    void display() override;
+    void display();
 };
 void B::display(){
     cout << "Display function of class B";
