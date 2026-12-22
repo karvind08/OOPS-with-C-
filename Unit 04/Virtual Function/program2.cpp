@@ -2,7 +2,7 @@
 using namespace std;
 class A{
     public:
-        void display(){
+        virtual void display(){
             cout<<"Display in A"<<endl;
         }
         virtual void show(){

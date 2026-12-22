@@ -15,7 +15,7 @@ class B:public A{
             cout<<"Display in B"<<endl;
         }
         void show(){
-            cout<<"Show in A"<<endl;
+            cout<<"Show in B"<<endl;
         }
 };
 int main()
