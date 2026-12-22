@@ -12,7 +12,7 @@ class A{
 class B:public A{
     public:
         void display(){
-            cout<<"Display in A"<<endl;
+            cout<<"Display in B"<<endl;
         }
         void show(){
             cout<<"Show in A"<<endl;
