@@ -8,7 +8,7 @@ public:
 };
 class B : public A {
 public:
-    void display() override {
+    void display(){
         cout << "Class B display" << endl;
     }
 };
